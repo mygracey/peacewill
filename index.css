@@ -1,0 +1,405 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    border: 0;
+    overflow-x: hidden;
+    user-select: none;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+nav{
+    width:100vw;
+    height:4rem;
+    background:dodgerblue;
+    position:fixed;
+    z-index:100;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo{
+    color:white;
+
+}
+
+nav ul{
+    display:flex;
+    list-style: none;
+    justify-content: center;
+    gap:4rem;
+    transition: 0.5s ease;
+}
+
+nav ul a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color:white;
+}
+
+nav button{
+    background:transparent;
+    font-size:1.5rem;
+    color:white;
+    display: none;
+}
+
+.container{
+    padding-left:10%;
+    padding-right:10%;
+}
+
+.btn{
+    padding:1rem 2rem;
+    background:transparent;
+    border:2px solid white;
+    border-radius:4px;
+    color:white;
+    
+}
+
+
+
+section{
+    padding-top:4rem;
+    
+}
+
+.home{
+    width:100vw;
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.4)), url(images/science2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position:relative;
+    
+}
+
+.home h1,p{
+    color:white;
+    line-height: 1;
+    margin-bottom:1rem;
+}
+
+.home .text-box{
+    text-align:center;
+    
+    
+}
+
+.btn-home{
+    /* position:absolute; */
+    
+    text-decoration: none;
+    transition:0.5s ease;
+    margin-top:10rem;
+} 
+
+.btn-home:hover{
+    background:white;
+    color:dodgerblue;
+    letter-spacing: 2px;
+}
+
+/* Home Style Ends here*/
+
+.title-label{
+    width:100vw;
+    height:3rem;
+    padding:2rem;
+}
+.title-label h1{
+    text-align:center;
+    padding-bottom:1rem;
+}
+
+
+.about{
+    width:100vw;
+    height:100vh;
+    background:white;
+    margin-top:0rem;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.about h2{
+    text-align:center;
+}
+.about p{
+    color:black;
+    text-align:center;
+}
+.about .card-image{
+    background:url(images/scienceyellow.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.about .card-text{
+    padding-left:1rem;
+}
+
+/* End of About*/
+
+
+
+.services{
+    width:100vw;
+    height:120vh;
+    background:whitesmoke;
+        
+}
+.services .title{
+    text-align: center;
+    margin-top:1rem;
+}
+
+.services .grid{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top:1rem;
+    gap:1rem;
+}
+.grid .card{
+    height:15rem;
+    background:white;
+    /* box-shadow: 0 0 1rem gray; */
+    color:black;
+    border-radius: 4px;
+    
+}
+
+.grid .card:hover{
+    box-shadow:4px 4px 4px 4px silver;
+}
+
+.services .grid .card .text p{
+    color:black;
+    margin-top:0.5rem;
+}
+
+.image{
+    justify-content: center;
+}
+
+.services .fa{
+    margin-top:5rem;
+    margin-left:10rem;
+    font-size:2.5rem;
+    color:orange;
+    border-radius: 1rem;
+}
+
+.services .card:nth-child(2) .fa{
+    color:green;
+}
+.services .card:nth-child(3) .fa{
+    color:blue;
+}
+.services .card:nth-child(4) .fa{
+    color:teal;
+}
+.services .card:nth-child(5) .fa{
+    color:purple;
+}
+.services .card:nth-child(6) .fa{
+    color:red;
+}
+
+
+.services .card .text{
+    text-align:center;
+}
+
+
+footer{
+    width:100vw;
+    height:4rem;
+    background:dodgerblue;
+    text-align: center;
+    color:white;
+    
+}
+
+footer p{
+    margin-top:1rem;
+    font-size:0.8rem;
+}
+
+/* Tablet Responsiveness*/
+
+/**Mobile Responsiveness**/
+
+
+@media(max-width:1024px){
+ nav{
+    max-width:1024px;
+    background-color: transparent;
+ }
+ /* .btn-open-menu{
+    display: block;
+    cursor: pointer;
+    z-index:200;
+ }
+ .btn-close-menu{
+    z-index:200;
+    cursor: pointer;
+ }
+
+ .show-menu{
+    right:0;
+ } */
+
+ nav ul{
+    background:rgba(30, 143, 255, 0.554);
+    position:fixed;
+    top:0rem;
+    bottom:0;
+    right:-200px;
+    width:10rem;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ nav ul a{
+    color:white;
+    text-shadow: 0 0 1px black;
+    text-transform: lowercase;
+    
+ }
+
+ nav ul li{
+    position:relative;
+    top:-4rem;
+ }
+ .about .card-image{
+    margin-bottom:6rem;
+    border:4px solid orange;
+    border-radius: 4px;
+   
+}
+.services{
+    height:auto;
+    
+}
+
+.services .grid{
+    
+    grid-template-columns: repeat(2,1fr);
+    margin-bottom:2%;
+  
+    
+}
+
+
+footer{
+    max-width:1024px;
+}
+
+
+ 
+}
+
+
+
+
+@media(max-width:600px){
+ nav{
+    max-width:600px;
+    background-color: transparent;
+ }
+ .home h1{
+    font-size:1.4rem;
+    padding:2%;
+ }
+ .btn-open-menu{
+    display: block;
+    cursor: pointer;
+    z-index:200;
+ }
+ .btn-close-menu{
+    z-index:200;
+    cursor: pointer;
+ }
+
+ .show-menu{
+    right:0;
+ }
+
+ nav ul{
+    background:rgba(30, 143, 255, 0.554);
+    position:fixed;
+    top:0rem;
+    bottom:0;
+    right:-200px;
+    width:10rem;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ nav ul a{
+    color:white;
+    text-shadow: 0 0 1px black;
+    
+ }
+
+ nav ul li{
+    position:relative;
+    top:-4rem;
+ }
+ .about .card-image{
+    margin-bottom:6rem;
+    border:4px solid orange;
+    border-radius: 4px;
+   
+}
+.services{
+    height:auto;
+    
+}
+
+.services .grid{
+    
+    grid-template-columns: repeat(2,1fr);
+    margin-bottom:2%;
+  
+    
+}
+.about{
+    grid-template-columns: 1fr;
+    height:auto;
+     
+    
+   
+}
+.about .card-image{
+    height:20rem;
+   
+}
+
+.about .card-text{
+     height: 20rem;
+}
+.services .grid{
+    grid-template-columns: 1fr;
+    /* padding-left:2rem; */
+}
+
+footer{
+    max-width:600px;
+}
+
+
+ 
+}
+
