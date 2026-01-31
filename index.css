@@ -78,6 +78,7 @@ section{
     background-size: cover;
     background-position: center;
     display:flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     position:relative;
@@ -86,13 +87,22 @@ section{
 
 .home h1,p{
     color:white;
-    line-height: 1;
-    margin-bottom:1rem;
+    overflow-y: hidden;
+}
+
+.home h1{
+    font-size:3rem;
+    line-height:1.2;
+}
+.home p{
+    text-align: center;
+    width:50rem;
+    
 }
 
 .home .text-box{
     text-align:center;
-    
+    margin-top:2rem;
     
 }
 
@@ -101,7 +111,7 @@ section{
     
     text-decoration: none;
     transition:0.5s ease;
-    margin-top:10rem;
+    margin-top:1.5rem;
 } 
 
 .btn-home:hover{
@@ -143,10 +153,16 @@ section{
     background:url(images/scienceyellow.jpg);
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size:60rem;
+    margin-bottom: 2rem;
+    border-radius: 4rem;
+    overflow: hidden;
+    height:auto;
 }
+
 .about .card-text{
     padding-left:1rem;
+    margin-top:30%;
 }
 
 /* End of About*/
@@ -246,19 +262,10 @@ footer p{
     max-width:1024px;
     background-color: transparent;
  }
- /* .btn-open-menu{
-    display: block;
-    cursor: pointer;
-    z-index:200;
- }
- .btn-close-menu{
-    z-index:200;
-    cursor: pointer;
- }
-
+ 
  .show-menu{
     right:0;
- } */
+ } 
 
  nav ul{
     background:rgba(30, 143, 255, 0.554);
@@ -282,11 +289,20 @@ footer p{
     position:relative;
     top:-4rem;
  }
+ .home{
+    padding-left:3%;
+    padding-right:3%;
+ }
+
+ .home h1{
+    font-size:2rem;
+ }
+ .about{
+    grid-template-columns: 1fr;
+ }
+
  .about .card-image{
-    margin-bottom:6rem;
-    border:4px solid orange;
-    border-radius: 4px;
-   
+    
 }
 .services{
     height:auto;
@@ -319,8 +335,14 @@ footer{
     background-color: transparent;
  }
  .home h1{
-    font-size:1.4rem;
+    font-size:1.5rem;
     padding:2%;
+    width:auto;
+  
+ }
+ .home p{
+    font-size:0.9rem;
+    width:auto;
  }
  .btn-open-menu{
     display: block;
